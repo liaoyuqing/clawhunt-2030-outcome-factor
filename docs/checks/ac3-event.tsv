@@ -1,0 +1,8 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC3|事件到达前的因子值|0.250000|0.250000|docs/checks/ac3-event.tsv
+AC3|事件到达后结项数|2|2|docs/checks/ac3-event.tsv
+AC3|事件到达后成交数|1|1|docs/checks/ac3-event.tsv
+AC3|事件到达后的因子值|0.464286|0.464286|docs/checks/ac3-event.tsv
+AC3|统计行主键保持不变（增量更新而非新建）|相同|相同（28d50969-ae69-44b6-8d16-5289e061027a）|docs/checks/ac3-event.tsv
+AC3|更新后的理由文本|包含成交 1 次|过往 2 次对接成交 1 次，平均满意度 3.5（来源：商机结项记录）|docs/checks/ac3-event.tsv
+AC3|库内 outcome_factor 已落库|0.464286|0.464286|docs/checks/ac3-event.tsv

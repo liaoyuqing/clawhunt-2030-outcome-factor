@@ -1,0 +1,6 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC4|分母只含已结项商机（2 条结项 + 3 条搁置 + 1 条进行中）|2|2|docs/checks/ac4-onhold.tsv
+AC4|搁置商机的评分不进入满意度|2|2|docs/checks/ac4-onhold.tsv
+AC4|因子值（分母不含搁置）|0.414286|0.414286|docs/checks/ac4-onhold.tsv
+AC4|反向对照：把搁置计入分母（closed=5）的错误实现会得到|0.350000|0.350000（独立参照计算）|docs/checks/ac4-onhold.tsv
+AC4|正确实现与该错误值的差值|差值 > 0.030000|0.064286（通过）|docs/checks/ac4-onhold.tsv

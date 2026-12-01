@@ -1,0 +1,6 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC2|无结项记录的因子值|0.500000|0.500000|docs/checks/factor-numbers.tsv
+AC2|无结项记录不生成理由|null|null|docs/checks/factor-numbers.tsv
+AC2|无结项记录不产生平滑成交率|null|null|docs/checks/factor-numbers.tsv
+AC2|库内无结项记录企业的 outcome_factor|0.500000|0.500000|docs/checks/ac2-neutral.tsv
+AC2|库内无结项记录企业的 reason|null|null|docs/checks/ac2-neutral.tsv

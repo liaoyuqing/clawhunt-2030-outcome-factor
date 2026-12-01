@@ -1,0 +1,14 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|单次成交 的因子值|0.650000|0.650000|docs/checks/factor-numbers.tsv
+AC1|单次未成交 的因子值|0.350000|0.350000|docs/checks/factor-numbers.tsv
+AC1|小样本 4 次结项 的因子值|0.583333|0.583333|docs/checks/factor-numbers.tsv
+AC1|中样本 10 次结项 的因子值|0.380000|0.380000|docs/checks/factor-numbers.tsv
+AC1|大样本 100 次结项 的因子值|0.671429|0.671429|docs/checks/factor-numbers.tsv
+AC1|超大样本 1000 次结项 的因子值|0.679104|0.679104|docs/checks/factor-numbers.tsv
+AC1|全成交 的因子值|0.790000|0.790000|docs/checks/factor-numbers.tsv
+AC1|全失败 的因子值|0.090000|0.090000|docs/checks/factor-numbers.tsv
+AC1|无评分有结项 的因子值|0.390909|0.390909|docs/checks/factor-numbers.tsv
+AC1|成交率 100% 时，样本量 1/2/10/100/1000 的平滑成交率|单调不减|0.416667,0.500000,0.766667,0.966667,0.996517|docs/checks/factor-numbers.tsv
+AC1|成交率 60% 时，样本量 10/100/1000 的平滑成交率|单调上升且趋近 0.6|0.500000,0.585714,0.598507|docs/checks/factor-numbers.tsv
+AC1|小样本 4 次结项的平滑成交率|0.388889|0.388889|docs/checks/factor-numbers.tsv
+AC1|大样本 1000 次结项与实测成交率 0.6 的差值|0.001493|0.001493|docs/checks/factor-numbers.tsv

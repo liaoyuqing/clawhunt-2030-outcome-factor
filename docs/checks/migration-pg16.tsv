@@ -1,0 +1,6 @@
+AC编号|状态项|期望值|实测值|证据文件
+ALL|PostgreSQL 16 上 upgrade head 建表|alembic_version,company_match_stats,opportunities|alembic_version,company_match_stats,opportunities|docs/checks/migration-pg16.tsv
+ALL|迁移版本号|0001_initial|0001_initial|docs/checks/migration-pg16.tsv
+ALL|PostgreSQL 16 上 downgrade base 清空业务表|none|none|docs/checks/migration-pg16.tsv
+ALL|再次 upgrade head 后缺失的业务表|none|none|docs/checks/migration-pg16.tsv
+ALL|PostgreSQL 16 迁移往返结论|通过|通过|docs/checks/migration-pg16.tsv

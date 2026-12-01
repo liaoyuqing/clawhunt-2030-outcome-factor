@@ -1,0 +1,6 @@
+步骤|命令|退出码|日志
+pg16_migration_check|scripts/pg16_migration_check.py|0|docs/checks/raw/pg16_migration_check.log
+pytest|-m pytest -q --junitxml=docs/checks/raw/junit.xml|0|docs/checks/raw/pytest.log
+collect_test_summary|scripts/collect_test_summary.py|0|docs/checks/raw/collect_test_summary.log
+generate_evidence|scripts/generate_evidence.py|0|docs/checks/raw/generate_evidence.log
+negative_control|scripts/negative_control.py|0|docs/checks/raw/negative_control.log

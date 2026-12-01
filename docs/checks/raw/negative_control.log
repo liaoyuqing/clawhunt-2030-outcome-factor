@@ -1,0 +1,6 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|无平滑实现（2/4=0.5）与平滑成交率 0.388889 的差值|差值 >= 0.050000|0.111111（通过）|docs/checks/negative-control.tsv
+AC1|满意度若按 mean/5 归一（0.900000）与 (mean-1)/4（0.875000）的差值|差值 >= 0.010000|0.025000（通过）|docs/checks/negative-control.tsv
+AC4|搁置计入分母（closed=5）与正确分母（closed=2）的因子差值|差值 >= 0.030000|0.064286（通过）|docs/checks/negative-control.tsv
+AC2|无结项记录时朴素实现返回 0 与中性 0.5 的差值|差值 >= 0.400000|0.500000（通过）|docs/checks/negative-control.tsv
+RESULT: OK (every wrong implementation is measurably different)

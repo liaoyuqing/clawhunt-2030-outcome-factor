@@ -1,0 +1,2 @@
+generated: docs/checks/factor-numbers.tsv, ac1-smoothing.tsv, ac2-neutral.tsv, ac3-event.tsv, ac4-onhold.tsv
+RESULT: OK (all measured values equal the independently computed expectations)

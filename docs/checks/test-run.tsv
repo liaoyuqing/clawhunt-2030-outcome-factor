@@ -1,0 +1,9 @@
+AC编号|状态项|期望值|实测值|证据文件
+ALL|pytest 全量用例|0 失败|76 passed, 0 skipped, 0 failed|docs/checks/raw/pytest.log
+ALL|pytest 退出码|0|0|docs/checks/raw/pytest.log
+ALL|tests.test_outcome_pure 用例|0 失败|44 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
+ALL|tests.test_service_sqlite 用例|0 失败|13 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
+ALL|tests.test_event_incremental 用例|0 失败|9 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
+ALL|tests.test_nightly_recompute 用例|0 失败|6 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
+ALL|tests.test_migration_sqlite 用例|0 失败|3 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
+ALL|tests.test_migration_pg16 用例|0 失败|1 passed, 0 skipped, 0 failed|docs/checks/raw/junit.xml
